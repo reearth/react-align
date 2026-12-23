@@ -48,7 +48,11 @@
     "**/@types/react-dom": "19.2.3",
     "minimist": "^1.2.8",
     "@babel/runtime": "^7.29.7",
-    "js-yaml": "^4.2.0"
+    "js-yaml": "^4.2.0",
+    "eslint-plugin-import-x": "^4.20.3",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.8",
+    "@microsoft/api-extractor/semver": "^7.8.6",
+    "@rushstack/node-core-library/semver": "^7.8.6"
   },
   "devDependencies": {
     "@hello-pangea/dnd": "^18.0.1",
